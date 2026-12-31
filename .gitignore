@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.DS_Store
+**/.DS_Store
+
+.vscode/
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+node_modules/
+.next/
+out/

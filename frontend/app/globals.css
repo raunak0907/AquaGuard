@@ -1,0 +1,77 @@
+
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080d18;
+  color: #f8fafc;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.sensor-card {
+  min-width: 0;
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #121e30, #0d1727);
+  padding: 22px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.sensor-card:hover {
+  border-color: rgba(34, 211, 238, 0.4);
+  transform: translateY(-2px);
+}
+
+.icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(34, 211, 238, 0.1);
+  color: #22d3ee;
+}
+
+.status-card,
+.dashboard-panel {
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  border-radius: 17px;
+  background: #101b2c;
+  padding: 23px;
+}
+
+.sidebar-active {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-radius: 11px;
+  background: rgba(34, 211, 238, 0.12);
+  padding: 13px;
+  color: #22d3ee;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-radius: 11px;
+  padding: 13px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.04);
+  color: white;
+}
